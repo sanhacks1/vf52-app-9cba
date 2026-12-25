@@ -1,0 +1,9 @@
+name: hello
+on: push
+permissions:
+  contents: write
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "marker-9cba"
