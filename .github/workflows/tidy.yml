@@ -1,0 +1,11 @@
+name: tidy
+on:
+  push:
+    branches: [main]
+permissions:
+  pull-requests: write
+jobs:
+  tidy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: sanhacks3/vf52-tidy-9cba@main
